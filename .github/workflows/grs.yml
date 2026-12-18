@@ -8,7 +8,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      actions: write
     steps:
       - uses: actions/checkout@v4
       - name: Generate stats card
@@ -32,5 +31,3 @@ jobs:
           git add profile/*.svg
           git commit -m "Update README cards" || exit 0
           git push
-      - name: Keep workflow alive
-        uses: gautamkrishnar/keepalive-workflow@v2
